@@ -187,3 +187,31 @@ pip install pandas numpy scikit-learn scipy ucimlrepo
 
 ## Conclusion
 This task demonstrates the implementation of machine learning classification algorithms on the Adult Income Dataset. Different models were trained and evaluated using multiple performance metrics. Random Forest achieved the best overall F1 score of 67.77%, making it the best-performing model among the three tested algorithms.
+
+# Task 3: Model Improvement
+
+## Objective
+Improve the Random Forest model using feature engineering, cross-validation, and hyperparameter tuning.
+
+## Dataset
+UCI Adult Income Dataset.
+
+## Work Done
+- Created two new features:
+  - `capital_net`: Capital gain minus capital loss.
+  - `hours_over_40`: Identifies people working more than 40 hours per week.
+- Used 5-fold Stratified Cross-Validation.
+- Tested different Random Forest hyperparameters:
+  - `n_estimators`: 100, 200
+  - `max_depth`: 10, 20, None
+- Selected the best parameter combination based on F1 Score.
+
+## Results
+
+| Model | F1 Score |
+|---|---:|
+| Before Improvement | 0.671 |
+| After Improvement | 0.677 |
+
+## Conclusion
+Feature engineering and hyperparameter tuning improved the Random Forest model's F1 Score from 0.671 to 0.677.
