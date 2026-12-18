@@ -215,3 +215,43 @@ UCI Adult Income Dataset.
 
 ## Conclusion
 Feature engineering and hyperparameter tuning improved the Random Forest model's F1 Score from 0.671 to 0.677.
+
+# Task 4: Startup Success Prediction Using Machine Learning
+
+## Project Overview
+This project predicts whether a startup will become successful or shut down using Machine Learning algorithms. It analyzes factors such as funding, funding rounds, business category, and location.
+
+##  Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Jupyter Notebook
+- Joblib
+
+## Machine Learning Algorithms
+- Logistic Regression
+- Decision Tree
+- Random Forest
+
+##  Key Steps
+1. Data Loading and Exploration
+2. Data Cleaning and Preprocessing
+3. Feature Engineering
+4. Training and Testing Data Splitting
+5. Model Building and Comparison
+6. Cross-Validation and Hyperparameter Tuning
+7. Model Evaluation
+8. Saving the Best Model and Making Predictions
+
+## Evaluation Metrics
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+
+##  Objective
+To identify patterns in startup data and predict startup success or failure using Machine Learning.
+
+##  Future Scope
+Develop a web application where users can enter startup details and get success predictions.
